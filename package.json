@@ -1,0 +1,13 @@
+{
+    "name": "todo-app",
+    "version": "1.0.0",
+    "description": "A workplace todo app",
+    "author": "K Ganavi <ganavi@outlook.com>",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^4.16.1"
+    }
+}
